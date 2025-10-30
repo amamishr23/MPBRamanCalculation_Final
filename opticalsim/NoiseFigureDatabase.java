@@ -70,7 +70,7 @@ public class NoiseFigureDatabase {
         return new NFResult(nf);
     }
 
-    // === Helper methods for GUI ===
+    // === Helper methods for GUI ==
 
     public static double[] getEDFACoefficients(String platform, String amplifier) {
         switch (amplifier.toUpperCase()) {
